@@ -36,14 +36,14 @@
   display: flex;
 }
 .task-list {
-  margin:0;
+  margin: 0;
   padding: 0px;
 }
 .task-item,.todo-app__title {
-  list-style:none;
+  list-style: none;
 }
 input,button{
-  outline:none;
+  outline: none;
 }
 .todo-app__add-button,
 .task-item__edit-button,
@@ -141,7 +141,7 @@ input[type="text"]:focus {
 
 /* Edit Task */
 .task-item input[type=text] {
-  display:none
+  display: none
 }
 
 .task-item--editing input[type=text] {
