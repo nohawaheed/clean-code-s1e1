@@ -63,13 +63,13 @@ var addTask=function(){
   console.log("Add Task...");
   //Create a new list item with the text from the #new-task:
   if (!taskInput.value) return;
-   var listItem=createNewTaskElement(taskInput.value);
+    var listItem=createNewTaskElement(taskInput.value);
 
-  //Append listItem to incompleteTaskHolder
-  incompleteTaskHolder.appendChild(listItem);
-  bindTaskEvents(listItem, taskCompleted);
+    //Append listItem to incompleteTaskHolder
+    incompleteTaskHolder.appendChild(listItem);
+    bindTaskEvents(listItem, taskCompleted);
 
-  taskInput.value="";
+    taskInput.value="";
 
 }
 
@@ -117,12 +117,12 @@ var deleteTask=function(){
 
 //Mark task completed
 var taskCompleted=function(){
-console.log("Complete Task...");
+  console.log("Complete Task...");
 
-//Append the task list item to the #completed-tasks
-var listItem=this.parentNode;
-completedTasksHolder.appendChild(listItem);
-bindTaskEvents(listItem, taskIncomplete);
+  //Append the task list item to the #completed-tasks
+  var listItem=this.parentNode;
+  completedTasksHolder.appendChild(listItem);
+  bindTaskEvents(listItem, taskIncomplete);
 
 }
 
@@ -172,8 +172,8 @@ var bindTaskEvents=function(taskListItem,checkBoxEventHandler){
 //for each list item
 for (var i=0; i<incompleteTaskHolder.children.length;i++){
 
-//bind events to list items chldren(tasksCompleted)
-bindTaskEvents(incompleteTaskHolder.children[i],taskCompleted);
+  //bind events to list items chldren(tasksCompleted)
+  bindTaskEvents(incompleteTaskHolder.children[i],taskCompleted);
 }
 
 
