@@ -43,9 +43,12 @@ var createNewTaskElement = function(taskString){
   editButton.innerText = "Edit"; //innerText encodes special characters, HTML does not.
   editButton.className = "task-item__edit-button";
 
+  listItem.className= "task-item";
+
   deleteButton.className = "task-item__delete-button";
   deleteButtonImg.src = "./remove.svg";
   deleteButtonImg.alt = "";
+  deleteButtonImg.className='task-item__delete-icon';
   deleteButton.appendChild(deleteButtonImg);
 
 
