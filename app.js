@@ -45,6 +45,7 @@ var createNewTaskElement = function(taskString){
 
   deleteButton.className = "task-item__delete-button";
   deleteButtonImg.src = "./remove.svg";
+  deleteButtonImg.alt = "";
   deleteButton.appendChild(deleteButtonImg);
 
 
