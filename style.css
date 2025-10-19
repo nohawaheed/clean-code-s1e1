@@ -39,7 +39,8 @@
   margin: 0;
   padding: 0px;
 }
-.task-item,.todo-app__title {
+.task-item,
+.todo-app__title {
   list-style: none;
 }
 input,button{
@@ -103,7 +104,6 @@ input[type="text"]:focus {
   overflow: hidden;
   padding: 20px 0;
   border-bottom: 1px solid #eee;
-
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -121,7 +121,7 @@ input[type="text"]:focus {
   font-size: 18px;
   width: 226px;
 }
-.task-item >    input[type="text"] {
+.task-item > input[type="text"] {
   width: 226px;
 }
 .task-item__delete-icon {
